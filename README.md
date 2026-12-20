@@ -3,7 +3,7 @@
 [![CI](https://github.com/jarvisluk/jspdf-blend-modes/actions/workflows/ci.yml/badge.svg)](https://github.com/jarvisluk/jspdf-blend-modes/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/jspdf-blend-modes.svg)](https://www.npmjs.com/package/jspdf-blend-modes)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/jspdf-blend-modes?label=gzip)](https://bundlephobia.com/package/jspdf-blend-modes)
-[![license](https://img.shields.io/npm/l/jspdf-blend-modes.svg)](./LICENSE)
+[![License: MIT-NC (Non-Commercial)](https://img.shields.io/badge/License-MIT--NC%20(Non--Commercial)-blue.svg)](./LICENSE)
 
 Real **PDF 1.4 blend modes** for [jsPDF](https://github.com/parallax/jsPDF) and
 [svg2pdf.js](https://github.com/yWorks/svg2pdf.js) — all 16 modes, plus a
@@ -182,4 +182,4 @@ of opening a public issue.
 
 ## License
 
-[MIT](./LICENSE)
+[MIT-NC (Non-Commercial)](./LICENSE)
